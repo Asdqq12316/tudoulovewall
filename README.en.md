@@ -30,6 +30,10 @@ You can also open `index.html` directly. `app.py` uses only the Python standard 
 - This is a personal project, not a general-purpose tool; there are no installers or releases.
 - Photos, text and music on the pages are for personal display only and are not covered by an open-source licence. Please do not copy the content.
 
+## Keywords
+
+personal homepage, static site, HTML pages, Python static server
+
 ## License
 
 No open-source licence is declared. Code is readable for reference; page content should not be reposted.
